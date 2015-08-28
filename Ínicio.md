@@ -1,6 +1,6 @@
 Bem vindo à Wiki do projeto SistemaOntologia.
 
-Este sistema tem como objetivo auxiliar o bibliotecário indexar obras e documentos em um catálogo.
+Este sistema tem como objetivo auxiliar o bibliotecário a indexar obras e documentos em um catálogo.
 
 Este projeto tem como tecnologias
 * Java EE
