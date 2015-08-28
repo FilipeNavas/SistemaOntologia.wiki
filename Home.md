@@ -9,4 +9,4 @@ Este projeto tem como tecnologias
 
 O uso do banco de dados orientado a grafos Neo4j possiblita a representação de relacionamentos entre assuntos, sendo assim uma excelente estrutura para armazenar a **ontologia** proposta.
 
-Mais detalhes sobre ontologia, veja aqui.
+Mais detalhes sobre ontologia, veja [aqui](https://github.com/FilipeNavas/SistemaOntologia/wiki/Ontologia).
